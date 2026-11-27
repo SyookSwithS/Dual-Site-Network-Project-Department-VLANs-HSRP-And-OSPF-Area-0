@@ -65,7 +65,6 @@ Router IDs: L3-Site1-1 `1.1.1.1`, L3-Site1-2 `1.1.1.2`, L3-Site2-1 `2.2.2.1`, L3
 
 ## Configuration
 
-Paste in small chunks, or use SSH/PuTTY for the firewalls.
 
 ### L2-Site1-1
 ```
