@@ -1,6 +1,6 @@
 # Dual-Site Network: VLAN, HSRP and OSPF Area 0 with Palo Alto Firewalls
 
-A two-site enterprise network lab built in **EVE-NG**. Each site has two access switches, two Layer 3 routers running **HSRP v1**, and a **Palo Alto PA-VM** firewall. Everything is connected with **OSPF Area 0**.
+A two-site enterprise network lab built in **Network Emulator**. Each site has two access switches, two Layer 3 routers running **HSRP v1**, and a **Palo Alto PA-VM** firewall. Everything is connected with **OSPF Area 0**.
 
 ![Topology](images/topology.png)
 
